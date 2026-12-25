@@ -1,6 +1,6 @@
 # Marriage Biodata privacy policy
 
-Last updated: 24 December 2026
+Last updated: 25 December 2026
 
 Marriage Biodata is made by Sanoj Technologies.
 
@@ -16,7 +16,11 @@ Only on your phone, in the app's own private storage, which Android keeps closed
 
 Nothing you type and no photo. We don't collect anything about you, and the app has no adverts, analytics or tracking.
 
-The app uses the internet only for Google Play payments. That includes asking Google Play for the price, and whether you have bought the designs, when the app opens. Google's payment software in the app may also send Google technical details about how it is working. Google handles these under its own privacy policy.
+The app uses the internet only for Google Play: for payments, and to let Google Play ask you once for a rating. For payments, the app asks Google Play for the price, and whether you have bought the designs, when it opens. Google's payment and rating software in the app may also send Google technical details about how it is working. Google handles these under its own privacy policy.
+
+## Rating the app
+
+After you save a biodata, Google Play may show its own box where you can rate the app. The app asks for this once, Google decides whether the box appears, and you can close it. The app isn't told whether you rated it. A rating or review you give goes to Google, not through us, and Google Play shows it publicly. You can change or delete it in Google Play.
 
 ## Photos and camera
 
